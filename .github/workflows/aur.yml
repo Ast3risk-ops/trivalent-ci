@@ -34,7 +34,7 @@ jobs:
         run: pacman -Syu --noconfirm --needed jq openssh git gnupg rpm-tools
 
       - name: Install slsa-verifier
-        uses: slsa-framework/actions/install/verifier@1b8a264e688b09fa0befb9b8d1e539a265b28640
+        uses: slsa-framework/actions/install/verifier@79b282f8ea9f0c8da23b975c0f7f92deb493ac89
 
       - name: Get GPG key
         run: |
